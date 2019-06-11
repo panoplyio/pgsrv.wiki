@@ -1,3 +1,4 @@
+```
 @startuml
 skinparam style strictuml
 
@@ -35,3 +36,4 @@ Execution --> ReadyForQuery : All rows sent\nSync (**S**)\nQuery (**Q**)\nFlush 
 ReadyForQuery --> [*] : disconnect
 
 @enduml
+```
