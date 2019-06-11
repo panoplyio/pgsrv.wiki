@@ -2,7 +2,9 @@
 skinparam style strictuml
 
 state ReadyForQuery: Session opened
+
 state ReadyForQuery: Saved statements (named/unnamed)
+
 state ReadyForQuery: No portals
 
 state Parsed : Statement created
