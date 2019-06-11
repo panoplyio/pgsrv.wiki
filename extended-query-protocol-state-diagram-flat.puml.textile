@@ -34,9 +34,4 @@ Execution --> ReadyForQuery : All rows sent\nSync (**S**)\nQuery (**Q**)\nFlush 
 
 ReadyForQuery --> [*] : disconnect
 
-footer
-
-***Errors in each state do not revert the state to the previous state but only cancels progress to the next state**
-end footer
-
 @enduml
