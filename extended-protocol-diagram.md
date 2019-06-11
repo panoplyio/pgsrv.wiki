@@ -1,4 +1,3 @@
-```puml
 @startuml
 skinparam style strictuml
 
@@ -13,6 +12,7 @@ state Planned : Portal created
 state Planned : Waiting for sync or additional steps
 
 state Execution
+
 state Execution : Waiting for sync or additional steps
 
 [*] --> ReadyForQuery : connect
@@ -41,4 +41,3 @@ footer
 end footer
 
 @enduml
-```
