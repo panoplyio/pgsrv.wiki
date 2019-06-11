@@ -1,6 +1,11 @@
+Based on [Postgres Extended Query Protocol](https://www.postgresql.org/docs/current/protocol-flow.html#PROTOCOL-FLOW-EXT-QUERY), `pgsrv` supports (WIP) the following states:
+
 ![image](http://www.plantuml.com/plantuml/png/bP8nJyCm48Lt_ueRsqWLEmCgLLinePOE39J1n0TOEEV8vm3vzrmSHLMiGCiIsxdlFJ-VlUIeGsmgf_Z3Kgs3he1Zwr2-mPQfeeI920-eJRlrOTzWQA_XWCpM4_WQ2SqlZFv40wbK8KM66UaApLL3QPnFg-uzr3v4xNZOUgS3Yv4O3bPG1fIfoO57RQEbDtZr0RYb4cJKniXFJzf95AnFhauJ9TKkRPTxfl9_JJVVM3PT8LzVxFDKFCDYSJFkYgXBJuHbL6fSc4BxSLOK-wAOJ_13k_f91-u4FD8QkGps9VrPJqjFNLbPCXsuIjB-Pe5Z5UTAzHly8HY8i-cFTEWw9Qj39hlu46g88AhHVVJp16u4777JiNFtJ7JnIJBTz56KEeKz4pqZynotpa7mNmoC5CSvZfI5tBg6txlbdIod7fkyJx4qbeS7kKGoJUL-0000)
 
 Note: Error in each state do not revert the state to the previous state but only cancels progress to the next state
+
+
+Please refer to Postgres documentation to see [Message Formats](https://www.postgresql.org/docs/current/protocol-message-formats.html).
 
 ---
 
