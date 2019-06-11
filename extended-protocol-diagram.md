@@ -1,4 +1,4 @@
-```
+```puml
 @startuml
 skinparam style strictuml
 
