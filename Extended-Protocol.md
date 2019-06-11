@@ -1,0 +1,1 @@
+![cached image](http://www.plantuml.com/plantuml/proxy?src=hhttps://github.com/panoplyio/pgsrv/wiki/extended-query-protocol-state-diagram-flat3.md)
