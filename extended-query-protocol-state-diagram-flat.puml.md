@@ -1,5 +1,4 @@
 ```
-@startuml
 skinparam style strictuml
 state ReadyForQuery: Session opened
 state ReadyForQuery: Saved statements (named/unnamed)
@@ -24,5 +23,4 @@ Planned --> Parsed : Parse (**P**)
 Execution --> Execution : Execute (**E**)
 Execution --> ReadyForQuery : All rows sent\nSync (**S**)\nQuery (**Q**)\nFlush (**H**)
 ReadyForQuery --> [*] : disconnect
-@enduml
 ```
