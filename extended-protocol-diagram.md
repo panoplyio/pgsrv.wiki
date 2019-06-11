@@ -1,3 +1,4 @@
+```
 @startuml
 skinparam style strictuml
 
@@ -40,3 +41,4 @@ footer
 end footer
 
 @enduml
+```
